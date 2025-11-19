@@ -1,7 +1,7 @@
 import random
 
 caracters = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
-print("Introduzca la longitud de su contraseña deseada:"12)
+print("Introduzca la longitud de su contraseña deseada:")
 length = int(input(""))
 password = ""
 for i in range(length):
